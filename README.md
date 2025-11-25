@@ -80,17 +80,22 @@ Our project received wide recognition in both Egyptian and international media a
 - [الجمهورية](https://algomhuria.gomhuriaonline.com/157913/)  
 - [الدستور](https://www.dostor.org/5208816)  
 - [مجلة الفصلة](https://www.facebook.com/share/p/1GGkqofHuV/)  
-
+- [الصفحة الثانية من جريدة الأهرام – 22 سبتمبر 2025](https://gate.ahram.org.eg/daily/News/993827.aspx)  
+- [مجلة الشباب – الأهرام](https://www.facebook.com/share/1BDe2L32bb/)  
 
 ### 🏛️ Official Announcements  
 - [صفحة جامعة القاهرة الرسمية على فيسبوك](https://www.facebook.com/share/p/1GNXCyYPTJ/)  
 - [وزارة التعليم العالي والبحث العلمي – تهنئة](https://www.facebook.com/100044185308658/posts/pfbid02sCQb4snLJMbTbupbZ9w5na5vx2Lr1p5Apqnz9WsmRRFEHs3TKPEJk7JDPc5wj9h7l/?mibextid=CDWPTG)  
-- [قسم هندسة النظم والحاسبات الطبية الحيوية – جامعة القاهرة (SBME)](https://www.linkedin.com/posts/systems-and-biomedical-engineering-department-cairo-university_biomedicalengineering-systemsengineering-activity-7373103522407587840-merD?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAADlltjYBEcFRugRLr3tsrzwplwl1fHCOMUQ&utm_campaign=copy_link)  
+- [قسم الهندسة الحيوية الطبية والمنظومات – جامعة القاهرة (SBME)](https://www.linkedin.com/posts/systems-and-biomedical-engineering-department-cairo-university_biomedicalengineering-systemsengineering-activity-7373103522407587840-merD?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAADlltjYBEcFRugRLr3tsrzwplwl1fHCOMUQ&utm_campaign=copy_link)  
 
 ### 📺 TV Program Coverage  
-Our project was also featured in a special episode of the Egyptian TV program **"الخلاصة"** on **قناة المحور**:  
+Our project was featured in multiple TV programs, including:  
 
-[![Watch on YouTube](https://img.youtube.com/vi/FwhOQz8wDzc/0.jpg)](https://youtu.be/FwhOQz8wDzc?feature=shared)  
+- **برنامج "الخلاصة" – قناة المحور**  
+  [![Watch on YouTube](https://img.youtube.com/vi/FwhOQz8wDzc/0.jpg)](https://youtu.be/FwhOQz8wDzc?feature=shared)  
+
+- **لقاء مع برنامج 4Tech – قناة BBC عربي**  
+  [![4Tech Program with BBC Arabic](assets/bbc-4tech-thumbnail.png)](https://www.bbc.com/arabic/bbc_arabic_tv/tv/n12t24w97)
 
 
 ---
